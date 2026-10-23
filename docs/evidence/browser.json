@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "chapter": 22,
+  "checks": [
+    "chapter-specific overview",
+    "actual versioned reference/mutant rows, critical gate and downloadable report",
+    "shared real native-MCP baseline preserved; responsive lab has no body overflow",
+    "actual API inventory and working self-hosted Swagger",
+    "specific illustrated concepts and actual code",
+    "seven original formative questions graded"
+  ],
+  "page_errors": []
+}

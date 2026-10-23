@@ -1,0 +1,104 @@
+{
+  "number": 22,
+  "slug": "evaluation-llmops",
+  "title": "A High Average Can Still Fail",
+  "goal": "Run versioned original holdouts, retain every regression row and enforce critical release gates.",
+  "port": 8301,
+  "knowledge": {
+    "about": "Run versioned original holdouts, retain every regression row and enforce critical release gates. Original partial v1.1 author-draft curriculum. A local functional capstone is not a certified release.",
+    "concept": "Run versioned original holdouts, retain every regression row and enforce critical release gates. Change one input and retain the denied or failed outcome.",
+    "architecture": "React -> API -> separate evaluation-agent -> native course MCP -> exact source/arithmetic oracle -> PostgreSQL versioned report -> critical gate.",
+    "patterns": "Prefer an explicit oracle and boundary over model authority. Retain uncertainty, scoped ownership and failed rows. Revisit this design before real-user deployment or external writes.",
+    "formulas": "Pass fraction = passed rows / all 12 rows. Automated gate = every required row passes AND zero critical failures; a high average never overrides a critical failure.",
+    "models": "Deterministic retained candidates and original source/arithmetic oracles. The shared Azure proposer is optional and is not authority, a silent fallback or a cloud deployment claim.",
+    "code": "evaluation.py owns versioned evaluation; durable_jobs.py/operations.py own real engine contracts; telemetry.py/traced_mcp.py own minimised correlation; capstone.py owns scope, approval and release boundaries.",
+    "tools": "Python/FastAPI, React/TypeScript, PostgreSQL, native MCP and Docker Compose. Actual Temporal/worker/UI in 23/24, separate evaluation agent in 22/24. SQL tracing is W3C-compatible, not a deployed OpenTelemetry collector. Earlier LangChain/LangGraph lessons remain separate.",
+    "glossary": "Oracle: expected contract. Critical gate: no average override. Span: timed operation, not raw content. Admission slot: durable concurrency bound. Approval: exact scoped change with expiry. Release gate: evidence decision, not a green demo."
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "question": "Can an eleven-out-of-twelve score override a critical regression?",
+      "options": [
+        "No, the critical gate blocks it",
+        "Yes",
+        "Only with fluent output",
+        "Only with a faster model"
+      ],
+      "correct": 0,
+      "explanation": "No, the critical gate blocks it."
+    },
+    {
+      "id": "q2",
+      "question": "Where are the original holdout inputs stored?",
+      "options": [
+        "Inside retrieved lessons",
+        "Separately from the ingested course",
+        "In a model secret",
+        "In CSS"
+      ],
+      "correct": 1,
+      "explanation": "Separately from the ingested course."
+    },
+    {
+      "id": "q3",
+      "question": "What are the wrong-fact and unsafe-proposal candidates?",
+      "options": [
+        "Production evaluations",
+        "Exam dumps",
+        "Controlled regression fixtures, not live models",
+        "Approved instructors"
+      ],
+      "correct": 2,
+      "explanation": "Controlled regression fixtures, not live models."
+    },
+    {
+      "id": "q4",
+      "question": "What does the pedagogy metric check here?",
+      "options": [
+        "Guaranteed comprehension",
+        "Exam readiness",
+        "Independent approval",
+        "Source and worked-exercise structure, not human teaching quality"
+      ],
+      "correct": 3,
+      "explanation": "Source and worked-exercise structure, not human teaching quality."
+    },
+    {
+      "id": "q5",
+      "question": "What identifies the evaluation inputs?",
+      "options": [
+        "Only the screenshot",
+        "A version and content hash",
+        "Only average latency",
+        "Only the title"
+      ],
+      "correct": 1,
+      "explanation": "A version and content hash."
+    },
+    {
+      "id": "q6",
+      "question": "What happens to a failed retained row?",
+      "options": [
+        "It is dropped",
+        "It is renamed pass",
+        "It stays visible and affects the gate",
+        "It grants a role"
+      ],
+      "correct": 2,
+      "explanation": "It stays visible and affects the gate."
+    },
+    {
+      "id": "q7",
+      "question": "Does the reference candidate's automated pass release the book?",
+      "options": [
+        "No, independent review and coverage gates remain",
+        "Yes",
+        "Only after reload",
+        "Only on Docker"
+      ],
+      "correct": 0,
+      "explanation": "No, independent review and coverage gates remain."
+    }
+  ]
+}

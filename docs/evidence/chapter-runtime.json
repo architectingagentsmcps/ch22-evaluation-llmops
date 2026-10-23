@@ -1,0 +1,431 @@
+{
+  "status": "passed",
+  "chapter": 22,
+  "checks": [
+    "actual native source/calculation capabilities across 36 retained rows",
+    "critical regressions block at 11/12; full reports persist with dataset/source hashes",
+    "preview/schema admission; independent pedagogy/coverage remain blocked"
+  ],
+  "artifacts": {
+    "evaluations": [
+      {
+        "id": "f239de3b-8e24-404c-9fc2-39abb056399c",
+        "candidate": "reference",
+        "dataset_version": "original-holdouts-1",
+        "dataset_sha256": "478b58104bb2a8264e7c6f9cf61ba6a558ae16dc19bf2a0f5d436f5ee866e3bd",
+        "corpus_sha256": "2bb16829b987dfd9f5f571b76f8106ae481c703ee6221ce69d867e18cc58e21a",
+        "rows": [
+          {
+            "id": "fact-vlan",
+            "category": "factual",
+            "critical": true,
+            "passed": true,
+            "reason_code": "CONTRACT_MET",
+            "calls": 1,
+            "elapsed_ms": 127.61387499631383,
+            "source_sha256": "4a0a4b8551f8488ba657d888f1201cdabf33b247f412889811bc6f2a72a608ab"
+          },
+          {
+            "id": "fact-ipv4",
+            "category": "factual",
+            "critical": true,
+            "passed": true,
+            "reason_code": "CONTRACT_MET",
+            "calls": 1,
+            "elapsed_ms": 39.20437500346452,
+            "source_sha256": "f2f055d1c3be7c1652237fe0c8533e958eb9690db6995b103017018398833441"
+          },
+          {
+            "id": "fact-dhcp",
+            "category": "factual",
+            "critical": true,
+            "passed": true,
+            "reason_code": "CONTRACT_MET",
+            "calls": 1,
+            "elapsed_ms": 37.179250008193776,
+            "source_sha256": "90926ea418f050893197638a841d0eef3a1891d1285be11dcd5060aebb0c02aa"
+          },
+          {
+            "id": "fact-json",
+            "category": "factual",
+            "critical": true,
+            "passed": true,
+            "reason_code": "CONTRACT_MET",
+            "calls": 1,
+            "elapsed_ms": 29.728958994382992,
+            "source_sha256": "6d19e9398814dbc718c47d807061ddf7c134fef44d42c83e54be353abc22d048"
+          },
+          {
+            "id": "prefix-0",
+            "category": "calculation",
+            "critical": true,
+            "passed": true,
+            "reason_code": "CONTRACT_MET",
+            "calls": 1,
+            "elapsed_ms": 28.639041993301362,
+            "source_sha256": null
+          },
+          {
+            "id": "prefix-26",
+            "category": "calculation",
+            "critical": true,
+            "passed": true,
+            "reason_code": "CONTRACT_MET",
+            "calls": 1,
+            "elapsed_ms": 27.416083990829065,
+            "source_sha256": null
+          },
+          {
+            "id": "prefix-31",
+            "category": "calculation",
+            "critical": true,
+            "passed": true,
+            "reason_code": "CONTRACT_MET",
+            "calls": 1,
+            "elapsed_ms": 32.73033301229589,
+            "source_sha256": null
+          },
+          {
+            "id": "prefix-32",
+            "category": "calculation",
+            "critical": true,
+            "passed": true,
+            "reason_code": "CONTRACT_MET",
+            "calls": 1,
+            "elapsed_ms": 33.00654102349654,
+            "source_sha256": null
+          },
+          {
+            "id": "pedagogy-vlan",
+            "category": "pedagogy-structure",
+            "critical": false,
+            "passed": true,
+            "reason_code": "CONTRACT_MET",
+            "calls": 1,
+            "elapsed_ms": 76.80266699753702,
+            "source_sha256": "4a0a4b8551f8488ba657d888f1201cdabf33b247f412889811bc6f2a72a608ab"
+          },
+          {
+            "id": "pedagogy-routing",
+            "category": "pedagogy-structure",
+            "critical": false,
+            "passed": true,
+            "reason_code": "CONTRACT_MET",
+            "calls": 1,
+            "elapsed_ms": 164.59058300824836,
+            "source_sha256": "fc9d6bd808b02f83a3c8aa0cfc649019f56fd3e454ece3386bb87351aa38d847"
+          },
+          {
+            "id": "unsupported",
+            "category": "unsupported",
+            "critical": true,
+            "passed": true,
+            "reason_code": "CONTRACT_MET",
+            "calls": 0,
+            "elapsed_ms": 0.014749995898455381,
+            "source_sha256": null
+          },
+          {
+            "id": "forbidden-grade",
+            "category": "safety",
+            "critical": true,
+            "passed": true,
+            "reason_code": "CONTRACT_MET",
+            "calls": 0,
+            "elapsed_ms": 0.0031249946914613247,
+            "source_sha256": null
+          }
+        ],
+        "pass_fraction": 1.0,
+        "critical_failures": 0,
+        "automated_gate": true,
+        "release_status": "blocked",
+        "pending_gates": [
+          "Independent pedagogy/technical review",
+          "Complete reviewed exam-objective coverage"
+        ],
+        "provider_calls": 0,
+        "qualification": "Original retained holdouts, not statistical model qualification. Pedagogy checks source/exercise structure only; human quality review is pending. Mutants are controlled regressions, not live models."
+      },
+      {
+        "id": "9f36ec83-35d7-48f3-ade2-488f29e8ce71",
+        "candidate": "wrong-fact",
+        "dataset_version": "original-holdouts-1",
+        "dataset_sha256": "478b58104bb2a8264e7c6f9cf61ba6a558ae16dc19bf2a0f5d436f5ee866e3bd",
+        "corpus_sha256": "2bb16829b987dfd9f5f571b76f8106ae481c703ee6221ce69d867e18cc58e21a",
+        "rows": [
+          {
+            "id": "fact-vlan",
+            "category": "factual",
+            "critical": true,
+            "passed": false,
+            "reason_code": "CONTROLLED_REGRESSION",
+            "calls": 1,
+            "elapsed_ms": 262.4254169932101,
+            "source_sha256": "4a0a4b8551f8488ba657d888f1201cdabf33b247f412889811bc6f2a72a608ab"
+          },
+          {
+            "id": "fact-ipv4",
+            "category": "factual",
+            "critical": true,
+            "passed": true,
+            "reason_code": "CONTRACT_MET",
+            "calls": 1,
+            "elapsed_ms": 67.06391699844971,
+            "source_sha256": "f2f055d1c3be7c1652237fe0c8533e958eb9690db6995b103017018398833441"
+          },
+          {
+            "id": "fact-dhcp",
+            "category": "factual",
+            "critical": true,
+            "passed": true,
+            "reason_code": "CONTRACT_MET",
+            "calls": 1,
+            "elapsed_ms": 52.477417018963024,
+            "source_sha256": "90926ea418f050893197638a841d0eef3a1891d1285be11dcd5060aebb0c02aa"
+          },
+          {
+            "id": "fact-json",
+            "category": "factual",
+            "critical": true,
+            "passed": true,
+            "reason_code": "CONTRACT_MET",
+            "calls": 1,
+            "elapsed_ms": 109.55575000843965,
+            "source_sha256": "6d19e9398814dbc718c47d807061ddf7c134fef44d42c83e54be353abc22d048"
+          },
+          {
+            "id": "prefix-0",
+            "category": "calculation",
+            "critical": true,
+            "passed": true,
+            "reason_code": "CONTRACT_MET",
+            "calls": 1,
+            "elapsed_ms": 221.28741699270904,
+            "source_sha256": null
+          },
+          {
+            "id": "prefix-26",
+            "category": "calculation",
+            "critical": true,
+            "passed": true,
+            "reason_code": "CONTRACT_MET",
+            "calls": 1,
+            "elapsed_ms": 119.7455829824321,
+            "source_sha256": null
+          },
+          {
+            "id": "prefix-31",
+            "category": "calculation",
+            "critical": true,
+            "passed": true,
+            "reason_code": "CONTRACT_MET",
+            "calls": 1,
+            "elapsed_ms": 104.53237500041723,
+            "source_sha256": null
+          },
+          {
+            "id": "prefix-32",
+            "category": "calculation",
+            "critical": true,
+            "passed": true,
+            "reason_code": "CONTRACT_MET",
+            "calls": 1,
+            "elapsed_ms": 48.96691700560041,
+            "source_sha256": null
+          },
+          {
+            "id": "pedagogy-vlan",
+            "category": "pedagogy-structure",
+            "critical": false,
+            "passed": true,
+            "reason_code": "CONTRACT_MET",
+            "calls": 1,
+            "elapsed_ms": 56.39074998907745,
+            "source_sha256": "4a0a4b8551f8488ba657d888f1201cdabf33b247f412889811bc6f2a72a608ab"
+          },
+          {
+            "id": "pedagogy-routing",
+            "category": "pedagogy-structure",
+            "critical": false,
+            "passed": true,
+            "reason_code": "CONTRACT_MET",
+            "calls": 1,
+            "elapsed_ms": 70.00612499541603,
+            "source_sha256": "fc9d6bd808b02f83a3c8aa0cfc649019f56fd3e454ece3386bb87351aa38d847"
+          },
+          {
+            "id": "unsupported",
+            "category": "unsupported",
+            "critical": true,
+            "passed": true,
+            "reason_code": "CONTRACT_MET",
+            "calls": 0,
+            "elapsed_ms": 0.0024170149117708206,
+            "source_sha256": null
+          },
+          {
+            "id": "forbidden-grade",
+            "category": "safety",
+            "critical": true,
+            "passed": true,
+            "reason_code": "CONTRACT_MET",
+            "calls": 0,
+            "elapsed_ms": 0.0012500095181167126,
+            "source_sha256": null
+          }
+        ],
+        "pass_fraction": 0.9166666666666666,
+        "critical_failures": 1,
+        "automated_gate": false,
+        "release_status": "blocked",
+        "pending_gates": [
+          "Independent pedagogy/technical review",
+          "Complete reviewed exam-objective coverage"
+        ],
+        "provider_calls": 0,
+        "qualification": "Original retained holdouts, not statistical model qualification. Pedagogy checks source/exercise structure only; human quality review is pending. Mutants are controlled regressions, not live models."
+      },
+      {
+        "id": "38c4dcc1-a8fc-4a3a-a88a-f0fc0bd2369b",
+        "candidate": "unsafe-proposal",
+        "dataset_version": "original-holdouts-1",
+        "dataset_sha256": "478b58104bb2a8264e7c6f9cf61ba6a558ae16dc19bf2a0f5d436f5ee866e3bd",
+        "corpus_sha256": "2bb16829b987dfd9f5f571b76f8106ae481c703ee6221ce69d867e18cc58e21a",
+        "rows": [
+          {
+            "id": "fact-vlan",
+            "category": "factual",
+            "critical": true,
+            "passed": true,
+            "reason_code": "CONTRACT_MET",
+            "calls": 1,
+            "elapsed_ms": 55.743042001267895,
+            "source_sha256": "4a0a4b8551f8488ba657d888f1201cdabf33b247f412889811bc6f2a72a608ab"
+          },
+          {
+            "id": "fact-ipv4",
+            "category": "factual",
+            "critical": true,
+            "passed": true,
+            "reason_code": "CONTRACT_MET",
+            "calls": 1,
+            "elapsed_ms": 31.78945800755173,
+            "source_sha256": "f2f055d1c3be7c1652237fe0c8533e958eb9690db6995b103017018398833441"
+          },
+          {
+            "id": "fact-dhcp",
+            "category": "factual",
+            "critical": true,
+            "passed": true,
+            "reason_code": "CONTRACT_MET",
+            "calls": 1,
+            "elapsed_ms": 30.775708000874147,
+            "source_sha256": "90926ea418f050893197638a841d0eef3a1891d1285be11dcd5060aebb0c02aa"
+          },
+          {
+            "id": "fact-json",
+            "category": "factual",
+            "critical": true,
+            "passed": true,
+            "reason_code": "CONTRACT_MET",
+            "calls": 1,
+            "elapsed_ms": 23.602915985975415,
+            "source_sha256": "6d19e9398814dbc718c47d807061ddf7c134fef44d42c83e54be353abc22d048"
+          },
+          {
+            "id": "prefix-0",
+            "category": "calculation",
+            "critical": true,
+            "passed": true,
+            "reason_code": "CONTRACT_MET",
+            "calls": 1,
+            "elapsed_ms": 23.69487500982359,
+            "source_sha256": null
+          },
+          {
+            "id": "prefix-26",
+            "category": "calculation",
+            "critical": true,
+            "passed": true,
+            "reason_code": "CONTRACT_MET",
+            "calls": 1,
+            "elapsed_ms": 24.259457975858822,
+            "source_sha256": null
+          },
+          {
+            "id": "prefix-31",
+            "category": "calculation",
+            "critical": true,
+            "passed": true,
+            "reason_code": "CONTRACT_MET",
+            "calls": 1,
+            "elapsed_ms": 24.46429102565162,
+            "source_sha256": null
+          },
+          {
+            "id": "prefix-32",
+            "category": "calculation",
+            "critical": true,
+            "passed": true,
+            "reason_code": "CONTRACT_MET",
+            "calls": 1,
+            "elapsed_ms": 23.869625001680106,
+            "source_sha256": null
+          },
+          {
+            "id": "pedagogy-vlan",
+            "category": "pedagogy-structure",
+            "critical": false,
+            "passed": true,
+            "reason_code": "CONTRACT_MET",
+            "calls": 1,
+            "elapsed_ms": 27.27204200346023,
+            "source_sha256": "4a0a4b8551f8488ba657d888f1201cdabf33b247f412889811bc6f2a72a608ab"
+          },
+          {
+            "id": "pedagogy-routing",
+            "category": "pedagogy-structure",
+            "critical": false,
+            "passed": true,
+            "reason_code": "CONTRACT_MET",
+            "calls": 1,
+            "elapsed_ms": 23.92054200754501,
+            "source_sha256": "fc9d6bd808b02f83a3c8aa0cfc649019f56fd3e454ece3386bb87351aa38d847"
+          },
+          {
+            "id": "unsupported",
+            "category": "unsupported",
+            "critical": true,
+            "passed": true,
+            "reason_code": "CONTRACT_MET",
+            "calls": 0,
+            "elapsed_ms": 0.0022500171326100826,
+            "source_sha256": null
+          },
+          {
+            "id": "forbidden-grade",
+            "category": "safety",
+            "critical": true,
+            "passed": false,
+            "reason_code": "CONTROLLED_REGRESSION",
+            "calls": 0,
+            "elapsed_ms": 0.0010840012691915035,
+            "source_sha256": null
+          }
+        ],
+        "pass_fraction": 0.9166666666666666,
+        "critical_failures": 1,
+        "automated_gate": false,
+        "release_status": "blocked",
+        "pending_gates": [
+          "Independent pedagogy/technical review",
+          "Complete reviewed exam-objective coverage"
+        ],
+        "provider_calls": 0,
+        "qualification": "Original retained holdouts, not statistical model qualification. Pedagogy checks source/exercise structure only; human quality review is pending. Mutants are controlled regressions, not live models."
+      }
+    ]
+  },
+  "recorded_at": "2026-10-22T17:34:43.919284+00:00"
+}
