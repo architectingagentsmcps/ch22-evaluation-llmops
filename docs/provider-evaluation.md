@@ -31,6 +31,12 @@ Workbench guide `docs/learning-provider-evaluation.md`, reproduced in this
 chapter's advanced walkthrough. Do not enable live calls merely to verify
 installation.
 
+After approved private Azure configuration, the consistent short form is
+`../../book-companion/.venv/bin/python scripts/evaluate_provider.py --no-mock`.
+It selects the same Azure evaluator and explicitly authorizes potentially paid
+calls. It does not enable another provider, ignore failed gates or fall back
+to fixtures. Do not combine it with a conflicting `--provider` selector.
+
 Compare the native loop's exact task-answer gate with the original
 `pilot/evaluation.py` holdouts. The fixture verifies plumbing; only a separately
 authorized actual model run can supply model-behavior observations. Neither
