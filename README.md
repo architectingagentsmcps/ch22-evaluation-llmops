@@ -2,6 +2,11 @@
 
 Run versioned original holdouts, retain every regression row and enforce critical release gates.
 
+**Optional shared-runtime extension:** [native-provider evaluation](docs/provider-evaluation.md)
+uses the Workbench included in the complete companion ZIP. It adds a fixture
+rehearsal and an explicitly opt-in live-provider path; the existing app below
+remains standalone.
+
 Standalone `ch22-evaluation-llmops`, with complete Python/React/PostgreSQL source and locked
 dependencies. No sibling repository is needed at runtime.
 
